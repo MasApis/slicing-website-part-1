@@ -1,0 +1,195 @@
+* {
+    font-family: 'Inter', Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    margin: 50px;
+    background-color: #FFFFFF;
+}
+
+/* Styling untuk navigasi */
+nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo img {
+    width: 198px;
+    height: 64px;
+}
+
+.navigation-list {
+    display: flex;
+    gap: 40px;
+    list-style-type: none;
+}
+
+.navigation-list-item a {
+    color: #FFA757;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Styling untuk konten utama */
+.main-content {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Bagian hero section */
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.hero-section .hero-title-1 {
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 100%;
+
+    color: #734933;
+    text-shadow: 0px 4px 4px #00000040;
+
+    margin-bottom: 30px;
+}
+
+.hero-section .hero-title-2 {
+    font-size: 96px;
+    font-weight: 700;
+    line-height: 100%;
+
+    color: #FFA757;
+    text-shadow: 0px 4px 4px #D19976;
+
+    margin-bottom: 30px;
+}
+
+.hero-section .hero-section-description {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 100%;
+
+    color: #734933;
+
+    margin-bottom: 30px;
+}
+
+.hero-section .hero-section-button {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 100%;
+
+    border: none;
+    cursor: pointer;
+    color: #FFFFFF;
+    background-color: #D19976;
+
+    padding: 10px 24px 10px 24px;
+    border-radius: 24px;
+    width: 274px;
+    height: 55px;
+}
+
+/* Bagian about product */
+.about-product {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.about-product .about-product-title-and-image {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.about-product .about-product-title-and-image .about-product-title {
+    font-size: 220px;
+    font-weight: 700;
+    line-height: 100%;
+
+    color: #FFA757;
+    text-shadow: -20px 21px 0px #fddcc7;
+}
+
+.about-product .about-product-title-and-image .about-product-image img {
+    position: relative;
+    top: -92px;
+    width: 878px;
+    height: 711px;
+
+    margin-bottom: -70px;
+}
+
+.about-product .about-product-description-and-button .about-product-description {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 40px;
+    text-align: justify;
+
+    color: #734933;
+
+    width: 1240px;
+    height: 200px;
+}
+
+.about-product .about-product-description-and-button .about-product-button {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 100%;
+
+    border: none;
+    cursor: pointer;
+    color: #FFFFFF;
+    background-color: #D19976;
+
+    padding: 10px 24px 10px 24px;
+    border-radius: 24px;
+    margin-top: 30px;
+    width: 274px;
+    height: 55px;
+}
+
+/* Bagian styling gallery */
+.gallery {
+    display: grid;
+    grid-gap: 15px;
+    grid-template-areas: 
+        "a a a"
+        "b b c"
+        "b b d"
+    ;
+    justify-content: center;
+
+    margin: 100px auto 100px auto;
+    width: 80%;
+}
+
+.gallery img {
+    width: 100%;
+    height: 100%;
+    border-radius: 24px;
+    object-fit: cover;
+}
+
+.gallery .pisang-melon {
+    grid-area: a;
+}
+
+.gallery .brownis {
+    grid-area: b;
+}
+
+.gallery .nastar {
+    grid-area: c;
+}
+
+.gallery .kripik {
+    grid-area: d;
+}
